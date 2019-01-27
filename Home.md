@@ -1,8 +1,11 @@
-![](https://user-images.githubusercontent.com/46916791/51804017-8a6c7500-2281-11e9-9817-e54ac179d782.PNG)# Paper cutting machine
+# Paper cutting machine
 # Introduction:
-Nowadays we require much of our things to be done with ease and more rapidly.With the advancement in science and technology we live in more sophisticated and comfortable environment.one of the advancement of technological field is the paper cutting machine.paper cutters similar to those of today's were patented in 1844 and 1852 by Gulillaume Massiquot.they have been around since the late 1830's, when in 1837 Thirault built a model with a fixed blade to a flat surface.Since the middle of 19th century,considerable improvements have been made by Fomm and Krause of Germany,Furnival in England,and oswego and seybold in the united states.paper cutting machine using geneva mechanism is one of the advancements in which paper can be cut with more precise and sophisticated way,thus making it a more popular and convenient device of today's era.[6]
+Nowadays we require much of our things to be done with ease and more rapidly.With the advancement in science and technology we live in more sophisticated and comfortable environment.one of the advancement of technological field is the paper cutting machine.paper cutters similar to those of today's were patented in 1844 and 1852 by Gulillaume Massiquot.they have been around since the late 1830's, when in 1837 Thirault built a model with a fixed blade to a flat surface.Since the middle of 19th century,considerable improvements have been made by Fomm and Krause of Germany,Furnival in England,and oswego and seybold in the united states.paper cutting machine using geneva mechanism is one of the advancements in which paper can be cut with more precise and sophisticated way,thus making it a more popular and convenient device of today's era.[
 
 # Earlier paper cutting machines:
+
+
+                           
           
 # Advantages of geneva mechanism:
 1)Geneva mechanism may be the simplest and least expensive of all mechanism.[1]
@@ -79,7 +82,7 @@ References:
 
 
 
-
+https://user-images.githubusercontent.com/46916791/51804374-f0f39200-2285-11e9-8e46-5031a3e7e8d4.PNG
 
 
 
